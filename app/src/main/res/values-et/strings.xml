@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <string name="set_hide_apps">Vali peidetavad rakendused</string>
     <string name="cancel">Katkesta</string>
     <string name="hidden_status">Peidetud</string>
@@ -31,7 +31,7 @@
     <string name="workmode">Peitmismeetodid</string>
     <string name="appearance">Välimus</string>
     <string name="view_github_repo">Lähtekoodi hoidla GitHubis</string>
-    <string name="learn_more">Ülesseadmise juhend</string>
+    <string name="learn_more">Kasutuselevõtmise juhend</string>
     <string name="storage_permission_request_message">Valitud kaustade peitmiseks ja näitamiseks vajab Amarok juurdepääsu kõigile failidele.</string>
     <string name="storage_permission_denied">Ilma juurdepääsuta salvestusruumile ei saa Amarok faile peita ega näidata.</string>
     <string name="apphider_not_ava">Vali seadetes rakenduste peitmise meetod.</string>
@@ -39,14 +39,14 @@
     <string name="about_description">Lisateave Amaroki kohta.</string>
     <string name="usage_description">Vaata, kuidas rakendusi ja faile peita ning näidata.</string>
     <string name="current_mode">Praegune meetod: %s</string>
-    <string name="apply_on_restart">Muudatuste jõustamiseks käivita rakendus uuesti.</string>
+    <string name="apply_on_restart">Selle muudatuse jõustamiseks käivita rakendus uuesti.</string>
     <string name="unhidden_toast">Nähtavaks tehtud</string>
     <string name="add_hide_files">Lisa kaust</string>
     <string name="remove_hide_path_description">Amarok ei peida enam seda kausta. Sinu faile ei kustutata.\n\n%s</string>
     <string name="not_local_storage_description">Amarok ei saa pilves olevaid kaustu peita.</string>
     <string name="check_update_on_start">Kontrolli automaatselt</string>
-    <string name="check_update_on_start_description">Rakenduse käivitamisel kontrolli uute versioonide olemasolu.</string>
-    <string name="check_update">Kontrolli rakenduse uuendusi</string>
+    <string name="check_update_on_start_description">Amaroki käivitamisel kontrolli uute versioonide olemasolu.</string>
+    <string name="check_update">Kontrolli rakenduse uuenduste olemasolu</string>
     <string name="check_update_description">Praegune versioon: %s</string>
     <string name="update_description">Amarok %1$s (järk %2$d) on allalaadimiseks saadaval.</string>
     <string name="apphider_none">Pole kasutusel</string>
@@ -72,20 +72,20 @@
     <string name="notification_channel_name">Kiirpeitmine</string>
     <string name="processing">Töötleme…</string>
     <string name="more_settings">Seaded</string>
-    <string name="misc">Varia</string>
+    <string name="misc">Muu</string>
     <string name="set_password">Lisa salasõna</string>
     <string name="filehider_none">Pole kasutusel</string>
-    <string name="warning">HOIATUS</string>
+    <string name="warning">Hoiatus</string>
     <string name="join_developer_channel">Telegrami grupp</string>
     <string name="hidden_toast">Peidetud</string>
     <string name="apphider_dhizuku">Dhizuku</string>
     <string name="analytics_description">Jaga arendajatega kasutusandmeid ja krahhiaruandeid.</string>
-    <string name="debug_info_description">Näitab teavet, mis aitab võimalike vigade ja probleemide lahendamisel.</string>
+    <string name="debug_info_description">Vaata teavet, mis aitab võimalike vigade ja probleemide lahendamisel.</string>
     <string name="switch_app_hider">Rakenduste peitmise meetod</string>
     <string name="switch_file_hider">Failide peitmise meetod</string>
     <string name="shizuku_permission_denied">Luba Amarokil Shizukut kasutada.</string>
     <string name="update_ava">Uus versioon on saadaval</string>
-    <string name="no_update_ava">Hetkel kasutad rakenduse viimast versiooni.</string>
+    <string name="no_update_ava">Kasutusel on Amaroki viimane versioon.</string>
     <string name="apphider_none_description">Rakenduste peitmiseks vali peitmismeetod.</string>
     <string name="obfuscate_file_header_description">Muuda ka iga faili esimesi baite, et enamik rakendusi ei tunneks faili ära. Tekst võib jääda loetavaks.</string>
     <string name="show_debug_info">Silumisteave</string>
@@ -100,7 +100,7 @@
     <string name="shizuku_hidden_api_error">Amarok ei pääsenud ligi Androidi paketihaldurile (IPackageManager).</string>
     <string name="shizuku_service_not_running">Käivita Shizuku ja proovi uuesti.</string>
     <string name="apphider_not_ava_title">Peitmismeetod pole saadaval</string>
-    <string name="folder_selector_hints">Vali selles seadmes kaust ja puuduta seejärel nuppu „Kasuta seda kausta“.</string>
+    <string name="folder_selector_hints">Vali selles seadmes kaust ja puuduta seejärel nuppu „Kasuta seda kausta.“</string>
     <string name="invalid_path">Sisesta kehtiv kausta asukohatee.</string>
     <string name="alert_permission_request_message">Ujuva nupu kasutamiseks luba Amarokil kuvada sisu teiste rakenduste peal.</string>
     <string name="display_root_apps">Näita juurkasutajaga seotud rakendusi</string>
@@ -109,7 +109,7 @@
     <string name="apphider_shizuku">Shizuku</string>
     <string name="apphider_shizuku_description">Peida rakendused Shizuku või Sui abil. Üks neist teenustest peab töötama.</string>
     <string name="participate_translation">Aita Amarokki tõlkida</string>
-    <string name="password_length_error">Salasõna pikkus peab jääma 3 ja 15 tähemärgi vahele.</string>
+    <string name="password_length_error">Kasuta 3 kuni 15 tähemärki.</string>
     <string name="password_mismatch_error">Salasõnad ei klapi omavahel.</string>
     <string name="option_unava_when_hidden">Enne failide peitmise meetodi muutmist tee kõik kaustad nähtavaks.</string>
     <string name="obfuscate_text_file">Kaasa tekstifailid</string>
@@ -128,7 +128,7 @@
     <string name="update_channel_release">Stabiilsed versioonid</string>
     <string name="update_channel_beta">Beetaversioonid</string>
     <string name="update_available_title">Rakenduse uuendus on saadaval</string>
-    <string name="update_available_message">Uuendamiseks on saadaval versioon %s.</string>
+    <string name="update_available_message">Saadaval on Amaroki versioon %s.</string>
     <string name="view_on_github">Vaata GitHubis</string>
     <string name="checking_update">Kontrollin uuendusi…</string>
     <string name="update_check_failed">Uuenduste kontrollimine ei õnnestunud. Proovi hiljem uuesti.</string>
@@ -198,7 +198,7 @@
     <string name="quick_hide_notification_content">Kõigi üksuste peitmiseks puuduta teavitust.</string>
     <string name="invalid_action">Tundmatu toiming: %s</string>
     <string name="biometric_auth_description">Kasuta Amaroki salasõna asemel seadme biomeetrilist autentimist.</string>
-    <string name="lock_when">Lukusta Amarok</string>
+    <string name="lock_when">Lukusta Amarok, kui</string>
     <string name="lock_when_app_background">Amarokist lahkumisel</string>
     <string name="lock_when_screen_off">Ekraani väljalülitumisel</string>
     <string name="lock_when_reopen">Amaroki käivitamisel</string>
@@ -354,4 +354,5 @@
     <string name="hide_amarok_icon_dialog_message">Pärast ikooni peitmist sisesta Amaroki avamiseks <b>rakenduses Telefon kood ^1</b>.\n\nMõni rakenduste käivitaja ei värskenda rakenduste loendit kohe. Kui ikoon jääb nähtavale, võib selle puudutamisel avaneda süsteemiseadetes Amaroki teabeleht. Telefoni taaskäivitamisel kaob ikoon tavaliselt ära.</string>
     <string name="no_managed_apps">Peidetavate rakenduste valimiseks puuduta pliiatsiikooni.</string>
     <string name="no_managed_folders">Peidetava kausta valimiseks puuduta nuppu +.</string>
+    <string name="intent_api_no_browser" tools:ignore="MissingTranslation">Ei leidu ühtegi rakendust, mis oskaks avada API dokumente.</string>
 </resources>
