@@ -77,8 +77,8 @@
     <string name="dhizuku_permission_denied">Autorisez Amarok à utiliser Dhizuku.</string>
     <string name="dhizuku_not_init">Amarok ne peut pas se connecter à Dhizuku. Vérifiez que Dhizuku est installé et actif.</string>
     <string name="participate_translation">Aider à traduire Amarok</string>
-    <string name="participate_translation_description">Aidez-nous à traduire Amarok dans votre langue.</string>
-    <string name="warning">ATTENTION</string>
+    <string name="participate_translation_description">Contribuez à la traduction dans votre langue.</string>
+    <string name="warning">Avertissement</string>
     <string name="app_name_calendar">Calendrier</string>
     <string name="disguise">Camouflage en calendrier</string>
     <string name="filehider_obfuscate_description">Camoufler les fichiers en modifiant leur nom et, si vous le souhaitez, leur contenu. Aucun accès root requis.</string>
@@ -88,7 +88,7 @@
     <string name="hidden_toast">Masqué</string>
     <string name="not_local_storage">Choisissez un dossier sur cet appareil.</string>
     <string name="help">Aide</string>
-    <string name="no_update_ava">Vous utilisez la dernière version.</string>
+    <string name="no_update_ava">Amarok est à jour.</string>
     <string name="manually_set_path_description">Assurez-vous que le dossier existe. Amarok ne vérifiera pas le chemin.</string>
     <string name="apphider_shizuku_description">Masquer les applis avec Shizuku ou Sui. L’un de ces services doit être en cours d’exécution.</string>
     <string name="obfuscate_filename_description">Modifier les noms des fichiers et des dossiers sans changer le contenu des fichiers.</string>
@@ -108,7 +108,7 @@
     <string name="auto_hide_delay_description">Durée d’attente après l’extinction de l’écran.</string>
     <string name="chmod_samsung_warning">Certains appareils Samsung n’ont pas pu démarrer après l’utilisation de Chmod. Utilisez cette méthode à vos risques et périls. Consultez le ticket GitHub nº 105 pour en savoir plus.</string>
     <string name="welcome_msg">Amarok est une application libre et gratuite qui masque des applications et des fichiers sur votre appareil.\n\n<b>Amarok ne chiffre pas vos fichiers.</b> Ne comptez pas sur Amarok pour protéger vos fichiers ou applications confidentiels.\n\nAmarok est fourni sans aucune garantie. Vous êtes responsable des pertes ou dommages résultant de son utilisation.</string>
-    <string name="folder_selector_hints">Choisissez un dossier sur cet appareil, puis appuyez sur « Utiliser ce dossier ».</string>
+    <string name="folder_selector_hints">Choisissez un dossier sur cet appareil, puis appuyez sur « Utiliser ce dossier ».</string>
     <string name="remove_hide_path">Retirer ce dossier d’Amarok ?</string>
     <string name="enable_dynamic_color">Couleurs dynamiques</string>
     <string name="appearance">Apparence</string>
@@ -158,7 +158,7 @@
     <string name="calendar_editor_delete_confirm">Supprimer « %1$s » ?</string>
     <string name="calendar_editor_delete_series">Supprimer toutes les occurrences de « %1$s » dans cette série ?</string>
     <string name="calendar_reminder_delay">Android peut retarder les rappels pour économiser la batterie.</string>
-    <string name="spotlight_do_not_show_again">NE PLUS AFFICHER</string>
+    <string name="spotlight_do_not_show_again">Ne plus afficher ce message</string>
     <string name="filehider_not_ava_title">Masquage des fichiers indisponible</string>
     <string name="filehider_none">Désactivé</string>
     <string name="about_description">En savoir plus sur Amarok.</string>
@@ -171,7 +171,7 @@
     <string name="path_duplicated">Ce dossier figure déjà dans la liste, contient un autre dossier de la liste ou en fait partie.</string>
     <string name="check_update">Rechercher des mises à jour</string>
     <string name="check_update_description">Version actuelle : %s</string>
-    <string name="update_ava">Nouvelle version disponible</string>
+    <string name="update_ava">Mise à jour disponible</string>
     <string name="update_description">Amarok %1$s (build %2$d) est disponible au téléchargement.</string>
     <string name="update">Mise à jour</string>
     <string name="never">Jamais</string>
@@ -258,9 +258,9 @@
     </plurals>
     <string name="dashboard_history">Historique</string>
     <plurals name="dashboard_reveals_per_week">
-        <item quantity="one">Révélés env. %s j/sem.</item>
-        <item quantity="many">Révélés env. %s j/sem.</item>
-        <item quantity="other">Révélés env. %s j/sem.</item>
+        <item quantity="one">Révélé env. %s j/sem</item>
+        <item quantity="many">Révélés env. %s j/sem</item>
+        <item quantity="other">Révélés env. %s j/sem</item>
     </plurals>
     <string name="dashboard">Tableau de bord</string>
     <string name="apps">Applis</string>
@@ -286,7 +286,7 @@
     <string name="panic_color_mint">Vert menthe</string>
     <string name="panic_color_blue">Bleu</string>
     <string name="panic_color_violet">Violet</string>
-    <string name="lock_when">Verrouiller Amarok</string>
+    <string name="lock_when">Verrouiller Amarok lorsque</string>
     <string name="lock_when_app_background">Lorsque vous quittez Amarok</string>
     <string name="lock_when_screen_off">À l’extinction de l’écran</string>
     <string name="lock_when_reopen">Au démarrage d’Amarok</string>
@@ -358,4 +358,5 @@
     <string name="dialer_test_success_message">L’icône est toujours visible. Vous pouvez maintenant la masquer dans les paramètres sans refaire le test.</string>
     <string name="no_managed_apps">Appuyez sur le crayon pour choisir les applis à masquer.</string>
     <string name="no_managed_folders">Appuyez sur + pour choisir un dossier à masquer.</string>
+    <string name="intent_api_no_browser" tools:ignore="MissingTranslation">Aucun navigateur n\'est disponible pour ouvrir la documentation de l\'API.</string>
 </resources>
